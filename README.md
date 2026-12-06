@@ -2,7 +2,7 @@
 
 ## Important
 
-The VoiceToggle add-on has been depracated and is succeeded by the newer add-on called [Voice Profiles][Voice Profiles] which provides broader functionality.
+The VoiceToggle add-on has been depracated and is succeeded by the newer add-on called [Voice Profiles][Voice Profiles] which provides broader functionality. VoiceToggle is no longer being developed and transition to Voice Profiles is therefore recommended.
 
 ## Introduction
 
